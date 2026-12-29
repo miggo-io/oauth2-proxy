@@ -86,7 +86,7 @@ jobs:
     needs: publish
     strategy:
       matrix:
-        environment: [dev, production]
+        environment: [production]
     runs-on: ubuntu-latest
     environment: ${{ matrix.environment }}
     steps:
